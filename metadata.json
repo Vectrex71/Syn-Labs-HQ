@@ -1,0 +1,6 @@
+{
+  "name": "SYN LABS — Services Dashboard & Portal",
+  "description": "Zentrales Dashboard und Launchpad für alle Subdomains von syn-labs.app wie Syntracker, DriveDeck, CineTube, Visualizer, RSSer und ROM Collection Manager mit Impressum, Datenschutz und Link zu hj-wuethrich.cv.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
